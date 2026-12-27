@@ -1,0 +1,236 @@
+[
+  {
+    "case": "clean",
+    "policy": "naive",
+    "correct": true,
+    "answer": "Yes: 7 available to promise; requested 5.",
+    "available": 7,
+    "requested": 5,
+    "can_ship": true,
+    "answer_cache_hit": false,
+    "elapsed_ms": 8152.527,
+    "steps": [
+      {
+        "kind": "model",
+        "elapsed_ms": 8135.726,
+        "attempt": 1,
+        "text": "PUMP-41",
+        "input_tokens": 73,
+        "output_tokens": 5,
+        "finish_reason": "stop"
+      },
+      {
+        "kind": "tool",
+        "sku": "PUMP-41",
+        "result": "known",
+        "row": {
+          "sku": "PUMP-41",
+          "on_hand": 12,
+          "reserved": 3,
+          "held": 2,
+          "revision": 1
+        },
+        "elapsed_ms": 0.133
+      }
+    ]
+  },
+  {
+    "case": "clean",
+    "policy": "guarded",
+    "correct": true,
+    "answer": "Yes: 7 available to promise; requested 5.",
+    "available": 7,
+    "requested": 5,
+    "can_ship": true,
+    "answer_cache_hit": false,
+    "elapsed_ms": 8629.154,
+    "steps": [
+      {
+        "kind": "model",
+        "elapsed_ms": 8593.457,
+        "attempt": 1,
+        "text": "PUMP-41",
+        "input_tokens": 73,
+        "output_tokens": 5,
+        "finish_reason": "stop"
+      },
+      {
+        "kind": "tool",
+        "sku": "PUMP-41",
+        "result": "known",
+        "row": {
+          "sku": "PUMP-41",
+          "on_hand": 12,
+          "reserved": 3,
+          "held": 2,
+          "revision": 1
+        },
+        "elapsed_ms": 0.421
+      }
+    ]
+  },
+  {
+    "case": "repeat",
+    "policy": "guarded",
+    "correct": true,
+    "answer": "Yes: 7 available to promise; requested 5.",
+    "available": 7,
+    "requested": 5,
+    "can_ship": true,
+    "answer_cache_hit": true,
+    "elapsed_ms": 101.101,
+    "steps": []
+  },
+  {
+    "case": "repeat",
+    "policy": "naive",
+    "correct": true,
+    "answer": "Yes: 7 available to promise; requested 5.",
+    "available": 7,
+    "requested": 5,
+    "can_ship": true,
+    "answer_cache_hit": false,
+    "elapsed_ms": 5003.78,
+    "steps": [
+      {
+        "kind": "model",
+        "elapsed_ms": 5002.747,
+        "attempt": 1,
+        "text": "PUMP-41",
+        "input_tokens": 73,
+        "output_tokens": 5,
+        "finish_reason": "stop"
+      },
+      {
+        "kind": "tool",
+        "sku": "PUMP-41",
+        "result": "known",
+        "row": {
+          "sku": "PUMP-41",
+          "on_hand": 12,
+          "reserved": 3,
+          "held": 2,
+          "revision": 1
+        },
+        "elapsed_ms": 0.189
+      }
+    ]
+  },
+  {
+    "case": "after_reservation",
+    "policy": "naive",
+    "correct": true,
+    "answer": "No: 3 available to promise; requested 5.",
+    "available": 3,
+    "requested": 5,
+    "can_ship": false,
+    "answer_cache_hit": false,
+    "elapsed_ms": 5394.421,
+    "steps": [
+      {
+        "kind": "model",
+        "elapsed_ms": 5392.928,
+        "attempt": 1,
+        "text": "PUMP-41",
+        "input_tokens": 73,
+        "output_tokens": 5,
+        "finish_reason": "stop"
+      },
+      {
+        "kind": "tool",
+        "sku": "PUMP-41",
+        "result": "known",
+        "row": {
+          "sku": "PUMP-41",
+          "on_hand": 12,
+          "reserved": 7,
+          "held": 2,
+          "revision": 2
+        },
+        "elapsed_ms": 0.594
+      }
+    ]
+  },
+  {
+    "case": "after_reservation",
+    "policy": "guarded",
+    "correct": true,
+    "answer": "No: 3 available to promise; requested 5.",
+    "available": 3,
+    "requested": 5,
+    "can_ship": false,
+    "answer_cache_hit": false,
+    "elapsed_ms": 13130.218,
+    "steps": [
+      {
+        "kind": "model",
+        "elapsed_ms": 13128.968,
+        "attempt": 1,
+        "text": "PUMP-41",
+        "input_tokens": 73,
+        "output_tokens": 5,
+        "finish_reason": "stop"
+      },
+      {
+        "kind": "tool",
+        "sku": "PUMP-41",
+        "result": "known",
+        "row": {
+          "sku": "PUMP-41",
+          "on_hand": 12,
+          "reserved": 7,
+          "held": 2,
+          "revision": 2
+        },
+        "elapsed_ms": 0.108
+      }
+    ]
+  },
+  {
+    "case": "repeat_new_snapshot",
+    "policy": "guarded",
+    "correct": true,
+    "answer": "No: 3 available to promise; requested 5.",
+    "available": 3,
+    "requested": 5,
+    "can_ship": false,
+    "answer_cache_hit": true,
+    "elapsed_ms": 2.676,
+    "steps": []
+  },
+  {
+    "case": "repeat_new_snapshot",
+    "policy": "naive",
+    "correct": true,
+    "answer": "No: 3 available to promise; requested 5.",
+    "available": 3,
+    "requested": 5,
+    "can_ship": false,
+    "answer_cache_hit": false,
+    "elapsed_ms": 9754.538,
+    "steps": [
+      {
+        "kind": "model",
+        "elapsed_ms": 9753.004,
+        "attempt": 1,
+        "text": "PUMP-41",
+        "input_tokens": 73,
+        "output_tokens": 5,
+        "finish_reason": "stop"
+      },
+      {
+        "kind": "tool",
+        "sku": "PUMP-41",
+        "result": "known",
+        "row": {
+          "sku": "PUMP-41",
+          "on_hand": 12,
+          "reserved": 7,
+          "held": 2,
+          "revision": 2
+        },
+        "elapsed_ms": 0.355
+      }
+    ]
+  }
+]

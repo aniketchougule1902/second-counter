@@ -1,0 +1,297 @@
+{
+  "design": "Cases clean/repeat/after_reservation/repeat_new_snapshot were fixed before any guarded results. Same prompt/model/settings, one CPU thread per model/prompt batch, two separate ledgers; order alternates. Parallel CPU benchmark may affect latency. Other six cases excluded, not forgotten; see full benchmark. Developer-test trace transport (not Sentry cloud).",
+  "model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+  "provider": "llama.cpp",
+  "sdk": "2.44.0",
+  "llama_cpp_python": "0.3.38",
+  "totals": {
+    "naive": {
+      "questions": 4,
+      "strictly_correct": 4,
+      "model_calls": 4,
+      "tool_calls": 4,
+      "not_found_tool_results": 0,
+      "answer_cache_hits": 0,
+      "input_tokens": 292,
+      "output_tokens": 20,
+      "model_wall_ms": 70808.201,
+      "summed_turn_wall_ms": 70818.52,
+      "local_inference_api_usd": 0.0
+    },
+    "guarded": {
+      "questions": 4,
+      "strictly_correct": 4,
+      "model_calls": 2,
+      "tool_calls": 2,
+      "not_found_tool_results": 0,
+      "answer_cache_hits": 2,
+      "input_tokens": 146,
+      "output_tokens": 10,
+      "model_wall_ms": 41002.52,
+      "summed_turn_wall_ms": 41010.541,
+      "local_inference_api_usd": 0.0
+    }
+  },
+  "runs": [
+    {
+      "mode": "naive",
+      "results": [
+        {
+          "case": "clean",
+          "request": "Can we ship 5 units of PUMP-41?",
+          "expected": 7,
+          "correct": true,
+          "status": "known",
+          "available": 7,
+          "requested": 5,
+          "can_ship": true,
+          "answer": "Yes: 7 available to promise; requested 5.",
+          "answer_cache_hit": false,
+          "steps": [
+            {
+              "kind": "model",
+              "elapsed_ms": 12327.846,
+              "attempt": 1,
+              "text": "PUMP-41",
+              "input_tokens": 73,
+              "output_tokens": 5,
+              "finish_reason": "stop"
+            },
+            {
+              "kind": "tool",
+              "sku": "PUMP-41",
+              "result": "known",
+              "row": {
+                "sku": "PUMP-41",
+                "on_hand": 12,
+                "reserved": 3,
+                "held": 2,
+                "revision": 1
+              },
+              "elapsed_ms": 0.149
+            }
+          ],
+          "elapsed_ms": 12330.244
+        },
+        {
+          "case": "repeat",
+          "request": "Can we ship 5 units of PUMP-41?",
+          "expected": 7,
+          "correct": true,
+          "status": "known",
+          "available": 7,
+          "requested": 5,
+          "can_ship": true,
+          "answer": "Yes: 7 available to promise; requested 5.",
+          "answer_cache_hit": false,
+          "steps": [
+            {
+              "kind": "model",
+              "elapsed_ms": 18907.358,
+              "attempt": 1,
+              "text": "PUMP-41",
+              "input_tokens": 73,
+              "output_tokens": 5,
+              "finish_reason": "stop"
+            },
+            {
+              "kind": "tool",
+              "sku": "PUMP-41",
+              "result": "known",
+              "row": {
+                "sku": "PUMP-41",
+                "on_hand": 12,
+                "reserved": 3,
+                "held": 2,
+                "revision": 1
+              },
+              "elapsed_ms": 0.054
+            }
+          ],
+          "elapsed_ms": 18908.147
+        },
+        {
+          "case": "after_reservation",
+          "request": "Can we ship 5 units of PUMP-41?",
+          "expected": 3,
+          "correct": true,
+          "status": "known",
+          "available": 3,
+          "requested": 5,
+          "can_ship": false,
+          "answer": "No: 3 available to promise; requested 5.",
+          "answer_cache_hit": false,
+          "steps": [
+            {
+              "kind": "model",
+              "elapsed_ms": 13521.026,
+              "attempt": 1,
+              "text": "PUMP-41",
+              "input_tokens": 73,
+              "output_tokens": 5,
+              "finish_reason": "stop"
+            },
+            {
+              "kind": "tool",
+              "sku": "PUMP-41",
+              "result": "known",
+              "row": {
+                "sku": "PUMP-41",
+                "on_hand": 12,
+                "reserved": 7,
+                "held": 2,
+                "revision": 2
+              },
+              "elapsed_ms": 0.15
+            }
+          ],
+          "elapsed_ms": 13525.835
+        },
+        {
+          "case": "repeat_new_snapshot",
+          "request": "Can we ship 5 units of PUMP-41?",
+          "expected": 3,
+          "correct": true,
+          "status": "known",
+          "available": 3,
+          "requested": 5,
+          "can_ship": false,
+          "answer": "No: 3 available to promise; requested 5.",
+          "answer_cache_hit": false,
+          "steps": [
+            {
+              "kind": "model",
+              "elapsed_ms": 26051.971,
+              "attempt": 1,
+              "text": "PUMP-41",
+              "input_tokens": 73,
+              "output_tokens": 5,
+              "finish_reason": "stop"
+            },
+            {
+              "kind": "tool",
+              "sku": "PUMP-41",
+              "result": "known",
+              "row": {
+                "sku": "PUMP-41",
+                "on_hand": 12,
+                "reserved": 7,
+                "held": 2,
+                "revision": 2
+              },
+              "elapsed_ms": 0.152
+            }
+          ],
+          "elapsed_ms": 26054.294
+        }
+      ]
+    },
+    {
+      "mode": "guarded",
+      "results": [
+        {
+          "case": "clean",
+          "request": "Can we ship 5 units of PUMP-41?",
+          "expected": 7,
+          "correct": true,
+          "status": "known",
+          "available": 7,
+          "requested": 5,
+          "can_ship": true,
+          "answer": "Yes: 7 available to promise; requested 5.",
+          "answer_cache_hit": false,
+          "steps": [
+            {
+              "kind": "model",
+              "elapsed_ms": 18557.284,
+              "attempt": 1,
+              "text": "PUMP-41",
+              "input_tokens": 73,
+              "output_tokens": 5,
+              "finish_reason": "stop"
+            },
+            {
+              "kind": "tool",
+              "sku": "PUMP-41",
+              "result": "known",
+              "row": {
+                "sku": "PUMP-41",
+                "on_hand": 12,
+                "reserved": 3,
+                "held": 2,
+                "revision": 1
+              },
+              "elapsed_ms": 0.243
+            }
+          ],
+          "elapsed_ms": 18558.407
+        },
+        {
+          "case": "repeat",
+          "request": "Can we ship 5 units of PUMP-41?",
+          "expected": 7,
+          "correct": true,
+          "status": "known",
+          "available": 7,
+          "requested": 5,
+          "can_ship": true,
+          "answer": "Yes: 7 available to promise; requested 5.",
+          "answer_cache_hit": true,
+          "steps": [],
+          "elapsed_ms": 3.539
+        },
+        {
+          "case": "after_reservation",
+          "request": "Can we ship 5 units of PUMP-41?",
+          "expected": 3,
+          "correct": true,
+          "status": "known",
+          "available": 3,
+          "requested": 5,
+          "can_ship": false,
+          "answer": "No: 3 available to promise; requested 5.",
+          "answer_cache_hit": false,
+          "steps": [
+            {
+              "kind": "model",
+              "elapsed_ms": 22445.236,
+              "attempt": 1,
+              "text": "PUMP-41",
+              "input_tokens": 73,
+              "output_tokens": 5,
+              "finish_reason": "stop"
+            },
+            {
+              "kind": "tool",
+              "sku": "PUMP-41",
+              "result": "known",
+              "row": {
+                "sku": "PUMP-41",
+                "on_hand": 12,
+                "reserved": 7,
+                "held": 2,
+                "revision": 2
+              },
+              "elapsed_ms": 0.064
+            }
+          ],
+          "elapsed_ms": 22447.623
+        },
+        {
+          "case": "repeat_new_snapshot",
+          "request": "Can we ship 5 units of PUMP-41?",
+          "expected": 3,
+          "correct": true,
+          "status": "known",
+          "available": 3,
+          "requested": 5,
+          "can_ship": false,
+          "answer": "No: 3 available to promise; requested 5.",
+          "answer_cache_hit": true,
+          "steps": [],
+          "elapsed_ms": 0.972
+        }
+      ]
+    }
+  ]
+}

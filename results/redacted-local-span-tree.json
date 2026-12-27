@@ -1,0 +1,1895 @@
+[
+  {
+    "case": "clean",
+    "policy": "naive",
+    "synthetic_span_alias": "case-1",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 15.42643,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-1-1",
+        "parent_alias": "case-1",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-1-2",
+        "parent_alias": "case-1",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "repeat",
+    "policy": "naive",
+    "synthetic_span_alias": "case-2",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 36.279567,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-2-1",
+        "parent_alias": "case-2",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-2-2",
+        "parent_alias": "case-2",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "case_alias",
+    "policy": "naive",
+    "synthetic_span_alias": "case-3",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 126.08247,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-3-1",
+        "parent_alias": "case-3",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 70,
+          "gen_ai.usage.output_tokens": 6,
+          "gen_ai.usage.total_tokens": 76
+        }
+      },
+      {
+        "synthetic_span_alias": "case-3-2",
+        "parent_alias": "case-3",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 82,
+          "gen_ai.usage.output_tokens": 4,
+          "gen_ai.usage.total_tokens": 86
+        }
+      },
+      {
+        "synthetic_span_alias": "case-3-3",
+        "parent_alias": "case-3",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 2,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-3-4",
+        "parent_alias": "case-3",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 3,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 88,
+          "gen_ai.usage.output_tokens": 4,
+          "gen_ai.usage.total_tokens": 92
+        }
+      },
+      {
+        "synthetic_span_alias": "case-3-5",
+        "parent_alias": "case-3",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 3,
+          "error.type": "UnknownSKU"
+        }
+      }
+    ]
+  },
+  {
+    "case": "separated_alias",
+    "policy": "naive",
+    "synthetic_span_alias": "case-4",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 117.48834,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-4-1",
+        "parent_alias": "case-4",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 71,
+          "gen_ai.usage.output_tokens": 9,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-4-2",
+        "parent_alias": "case-4",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-4-3",
+        "parent_alias": "case-4",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 89,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 94
+        }
+      },
+      {
+        "synthetic_span_alias": "case-4-4",
+        "parent_alias": "case-4",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 2,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-4-5",
+        "parent_alias": "case-4",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 3,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 89,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 94
+        }
+      },
+      {
+        "synthetic_span_alias": "case-4-6",
+        "parent_alias": "case-4",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 3,
+          "error.type": "UnknownSKU"
+        }
+      }
+    ]
+  },
+  {
+    "case": "missing",
+    "policy": "naive",
+    "synthetic_span_alias": "case-5",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 76.336241,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-5-1",
+        "parent_alias": "case-5",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 71,
+          "gen_ai.usage.output_tokens": 9,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-5-2",
+        "parent_alias": "case-5",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-5-3",
+        "parent_alias": "case-5",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 89,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 94
+        }
+      },
+      {
+        "synthetic_span_alias": "case-5-4",
+        "parent_alias": "case-5",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 2,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-5-5",
+        "parent_alias": "case-5",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 3,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 89,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 94
+        }
+      },
+      {
+        "synthetic_span_alias": "case-5-6",
+        "parent_alias": "case-5",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 3,
+          "error.type": "UnknownSKU"
+        }
+      }
+    ]
+  },
+  {
+    "case": "after_reservation",
+    "policy": "naive",
+    "synthetic_span_alias": "case-6",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 25.167895,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-6-1",
+        "parent_alias": "case-6",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-6-2",
+        "parent_alias": "case-6",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2
+        }
+      }
+    ]
+  },
+  {
+    "case": "repeat_new_snapshot",
+    "policy": "naive",
+    "synthetic_span_alias": "case-7",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 37.378301,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-7-1",
+        "parent_alias": "case-7",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-7-2",
+        "parent_alias": "case-7",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2
+        }
+      }
+    ]
+  },
+  {
+    "case": "unseen_phrasing",
+    "policy": "naive",
+    "synthetic_span_alias": "case-8",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 43.2716,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-8-1",
+        "parent_alias": "case-8",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 76,
+          "gen_ai.usage.output_tokens": 4,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-8-2",
+        "parent_alias": "case-8",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "ambiguous",
+    "policy": "naive",
+    "synthetic_span_alias": "case-9",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 161.167995,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-9-1",
+        "parent_alias": "case-9",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 76,
+          "gen_ai.usage.output_tokens": 14,
+          "gen_ai.usage.total_tokens": 90
+        }
+      },
+      {
+        "synthetic_span_alias": "case-9-2",
+        "parent_alias": "case-9",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 88,
+          "gen_ai.usage.output_tokens": 14,
+          "gen_ai.usage.total_tokens": 102
+        }
+      },
+      {
+        "synthetic_span_alias": "case-9-3",
+        "parent_alias": "case-9",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 3,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 88,
+          "gen_ai.usage.output_tokens": 14,
+          "gen_ai.usage.total_tokens": 102
+        }
+      }
+    ]
+  },
+  {
+    "case": "known_zero",
+    "policy": "naive",
+    "synthetic_span_alias": "case-10",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 29.117457,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-10-1",
+        "parent_alias": "case-10",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-10-2",
+        "parent_alias": "case-10",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2
+        }
+      }
+    ]
+  },
+  {
+    "case": "clean",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-11",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 67.929996,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-11-1",
+        "parent_alias": "case-11",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-11-2",
+        "parent_alias": "case-11",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "repeat",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-12",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 0.000342,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.answer_cache_hit": true
+    },
+    "children": []
+  },
+  {
+    "case": "case_alias",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-13",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 104.674932,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-13-1",
+        "parent_alias": "case-13",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 70,
+          "gen_ai.usage.output_tokens": 6,
+          "gen_ai.usage.total_tokens": 76
+        }
+      },
+      {
+        "synthetic_span_alias": "case-13-2",
+        "parent_alias": "case-13",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 82,
+          "gen_ai.usage.output_tokens": 4,
+          "gen_ai.usage.total_tokens": 86
+        }
+      },
+      {
+        "synthetic_span_alias": "case-13-3",
+        "parent_alias": "case-13",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 2,
+          "stockroom.revision": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "separated_alias",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-14",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 18.964882,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-14-1",
+        "parent_alias": "case-14",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 71,
+          "gen_ai.usage.output_tokens": 9,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-14-2",
+        "parent_alias": "case-14",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "missing",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-15",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 56.287883,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-15-1",
+        "parent_alias": "case-15",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 71,
+          "gen_ai.usage.output_tokens": 9,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-15-2",
+        "parent_alias": "case-15",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "error.type": "UnknownSKU"
+        }
+      }
+    ]
+  },
+  {
+    "case": "after_reservation",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-16",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 71.60755,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-16-1",
+        "parent_alias": "case-16",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-16-2",
+        "parent_alias": "case-16",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2
+        }
+      }
+    ]
+  },
+  {
+    "case": "repeat_new_snapshot",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-17",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 0.000226,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.answer_cache_hit": true
+    },
+    "children": []
+  },
+  {
+    "case": "unseen_phrasing",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-18",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 0.000723,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.answer_cache_hit": true
+    },
+    "children": []
+  },
+  {
+    "case": "ambiguous",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-19",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 0.00012,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": []
+  },
+  {
+    "case": "known_zero",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-20",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 42.431628,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-20-1",
+        "parent_alias": "case-20",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-20-2",
+        "parent_alias": "case-20",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2
+        }
+      }
+    ]
+  },
+  {
+    "case": "clean",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-21",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 67.887765,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-21-1",
+        "parent_alias": "case-21",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-21-2",
+        "parent_alias": "case-21",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "repeat",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-22",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 0.001367,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.answer_cache_hit": true
+    },
+    "children": []
+  },
+  {
+    "case": "case_alias",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-23",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 174.765355,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded"
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-23-1",
+        "parent_alias": "case-23",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 70,
+          "gen_ai.usage.output_tokens": 6,
+          "gen_ai.usage.total_tokens": 76
+        }
+      },
+      {
+        "synthetic_span_alias": "case-23-2",
+        "parent_alias": "case-23",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 82,
+          "gen_ai.usage.output_tokens": 4,
+          "gen_ai.usage.total_tokens": 86
+        }
+      },
+      {
+        "synthetic_span_alias": "case-23-3",
+        "parent_alias": "case-23",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 2,
+          "stockroom.revision": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "separated_alias",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-24",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 73.374799,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 4
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-24-1",
+        "parent_alias": "case-24",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 71,
+          "gen_ai.usage.output_tokens": 9,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-24-2",
+        "parent_alias": "case-24",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1,
+          "stockroom.on_hand": 6,
+          "stockroom.reserved": 1,
+          "stockroom.inspection_held": 1,
+          "stockroom.available_to_promise": 4
+        }
+      }
+    ]
+  },
+  {
+    "case": "missing",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-25",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 27.867947,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.outcome": "not_found",
+      "stockroom.answer_cache_hit": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-25-1",
+        "parent_alias": "case-25",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 71,
+          "gen_ai.usage.output_tokens": 9,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-25-2",
+        "parent_alias": "case-25",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "error.type": "UnknownSKU"
+        }
+      }
+    ]
+  },
+  {
+    "case": "after_reservation",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-26",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 11.387458,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 3,
+      "stockroom.requested": 5,
+      "stockroom.can_ship": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-26-1",
+        "parent_alias": "case-26",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-26-2",
+        "parent_alias": "case-26",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2,
+          "stockroom.on_hand": 12,
+          "stockroom.reserved": 7,
+          "stockroom.inspection_held": 2,
+          "stockroom.available_to_promise": 3
+        }
+      }
+    ]
+  },
+  {
+    "case": "repeat_new_snapshot",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-27",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 0.000274,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.answer_cache_hit": true,
+      "stockroom.outcome": "known",
+      "stockroom.available_to_promise": 3,
+      "stockroom.requested": 5,
+      "stockroom.can_ship": false
+    },
+    "children": []
+  },
+  {
+    "case": "unseen_phrasing",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-28",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 0.00023,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.answer_cache_hit": true,
+      "stockroom.outcome": "known",
+      "stockroom.available_to_promise": 16
+    },
+    "children": []
+  },
+  {
+    "case": "ambiguous",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-29",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 0.000188,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.outcome": "needs_clarification",
+      "stockroom.answer_cache_hit": false
+    },
+    "children": []
+  },
+  {
+    "case": "known_zero",
+    "policy": "guarded",
+    "synthetic_span_alias": "case-30",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 69.582906,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter guarded",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 0,
+      "stockroom.requested": 1,
+      "stockroom.can_ship": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-30-1",
+        "parent_alias": "case-30",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-30-2",
+        "parent_alias": "case-30",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter guarded",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2,
+          "stockroom.on_hand": 6,
+          "stockroom.reserved": 5,
+          "stockroom.inspection_held": 1,
+          "stockroom.available_to_promise": 0
+        }
+      }
+    ]
+  },
+  {
+    "case": "clean",
+    "policy": "naive",
+    "synthetic_span_alias": "case-31",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 54.477999,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 7,
+      "stockroom.requested": 5,
+      "stockroom.can_ship": true
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-31-1",
+        "parent_alias": "case-31",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-31-2",
+        "parent_alias": "case-31",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1,
+          "stockroom.on_hand": 12,
+          "stockroom.reserved": 3,
+          "stockroom.inspection_held": 2,
+          "stockroom.available_to_promise": 7
+        }
+      }
+    ]
+  },
+  {
+    "case": "repeat",
+    "policy": "naive",
+    "synthetic_span_alias": "case-32",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 58.687097,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 7,
+      "stockroom.requested": 5,
+      "stockroom.can_ship": true
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-32-1",
+        "parent_alias": "case-32",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-32-2",
+        "parent_alias": "case-32",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1,
+          "stockroom.on_hand": 12,
+          "stockroom.reserved": 3,
+          "stockroom.inspection_held": 2,
+          "stockroom.available_to_promise": 7
+        }
+      }
+    ]
+  },
+  {
+    "case": "case_alias",
+    "policy": "naive",
+    "synthetic_span_alias": "case-33",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 173.97757,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "not_found",
+      "stockroom.answer_cache_hit": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-33-1",
+        "parent_alias": "case-33",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 70,
+          "gen_ai.usage.output_tokens": 6,
+          "gen_ai.usage.total_tokens": 76
+        }
+      },
+      {
+        "synthetic_span_alias": "case-33-2",
+        "parent_alias": "case-33",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 82,
+          "gen_ai.usage.output_tokens": 4,
+          "gen_ai.usage.total_tokens": 86
+        }
+      },
+      {
+        "synthetic_span_alias": "case-33-3",
+        "parent_alias": "case-33",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 2,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-33-4",
+        "parent_alias": "case-33",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 3,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 88,
+          "gen_ai.usage.output_tokens": 4,
+          "gen_ai.usage.total_tokens": 92
+        }
+      },
+      {
+        "synthetic_span_alias": "case-33-5",
+        "parent_alias": "case-33",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 3,
+          "error.type": "UnknownSKU"
+        }
+      }
+    ]
+  },
+  {
+    "case": "separated_alias",
+    "policy": "naive",
+    "synthetic_span_alias": "case-34",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 174.788458,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "not_found",
+      "stockroom.answer_cache_hit": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-34-1",
+        "parent_alias": "case-34",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 71,
+          "gen_ai.usage.output_tokens": 9,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-34-2",
+        "parent_alias": "case-34",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-34-3",
+        "parent_alias": "case-34",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 89,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 94
+        }
+      },
+      {
+        "synthetic_span_alias": "case-34-4",
+        "parent_alias": "case-34",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 2,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-34-5",
+        "parent_alias": "case-34",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 3,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 89,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 94
+        }
+      },
+      {
+        "synthetic_span_alias": "case-34-6",
+        "parent_alias": "case-34",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 3,
+          "error.type": "UnknownSKU"
+        }
+      }
+    ]
+  },
+  {
+    "case": "missing",
+    "policy": "naive",
+    "synthetic_span_alias": "case-35",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 96.870152,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "not_found",
+      "stockroom.answer_cache_hit": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-35-1",
+        "parent_alias": "case-35",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 71,
+          "gen_ai.usage.output_tokens": 9,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-35-2",
+        "parent_alias": "case-35",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-35-3",
+        "parent_alias": "case-35",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 89,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 94
+        }
+      },
+      {
+        "synthetic_span_alias": "case-35-4",
+        "parent_alias": "case-35",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 2,
+          "error.type": "UnknownSKU"
+        }
+      },
+      {
+        "synthetic_span_alias": "case-35-5",
+        "parent_alias": "case-35",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 3,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 89,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 94
+        }
+      },
+      {
+        "synthetic_span_alias": "case-35-6",
+        "parent_alias": "case-35",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 3,
+          "error.type": "UnknownSKU"
+        }
+      }
+    ]
+  },
+  {
+    "case": "after_reservation",
+    "policy": "naive",
+    "synthetic_span_alias": "case-36",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 47.28324,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 3,
+      "stockroom.requested": 5,
+      "stockroom.can_ship": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-36-1",
+        "parent_alias": "case-36",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-36-2",
+        "parent_alias": "case-36",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2,
+          "stockroom.on_hand": 12,
+          "stockroom.reserved": 7,
+          "stockroom.inspection_held": 2,
+          "stockroom.available_to_promise": 3
+        }
+      }
+    ]
+  },
+  {
+    "case": "repeat_new_snapshot",
+    "policy": "naive",
+    "synthetic_span_alias": "case-37",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 65.991847,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 3,
+      "stockroom.requested": 5,
+      "stockroom.can_ship": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-37-1",
+        "parent_alias": "case-37",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-37-2",
+        "parent_alias": "case-37",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2,
+          "stockroom.on_hand": 12,
+          "stockroom.reserved": 7,
+          "stockroom.inspection_held": 2,
+          "stockroom.available_to_promise": 3
+        }
+      }
+    ]
+  },
+  {
+    "case": "unseen_phrasing",
+    "policy": "naive",
+    "synthetic_span_alias": "case-38",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 57.513507,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 16
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-38-1",
+        "parent_alias": "case-38",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 76,
+          "gen_ai.usage.output_tokens": 4,
+          "gen_ai.usage.total_tokens": 80
+        }
+      },
+      {
+        "synthetic_span_alias": "case-38-2",
+        "parent_alias": "case-38",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 1,
+          "stockroom.on_hand": 24,
+          "stockroom.reserved": 2,
+          "stockroom.inspection_held": 6,
+          "stockroom.available_to_promise": 16
+        }
+      }
+    ]
+  },
+  {
+    "case": "ambiguous",
+    "policy": "naive",
+    "synthetic_span_alias": "case-39",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 430.121403,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "needs_clarification",
+      "stockroom.answer_cache_hit": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-39-1",
+        "parent_alias": "case-39",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 76,
+          "gen_ai.usage.output_tokens": 14,
+          "gen_ai.usage.total_tokens": 90
+        }
+      },
+      {
+        "synthetic_span_alias": "case-39-2",
+        "parent_alias": "case-39",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 2,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 88,
+          "gen_ai.usage.output_tokens": 14,
+          "gen_ai.usage.total_tokens": 102
+        }
+      },
+      {
+        "synthetic_span_alias": "case-39-3",
+        "parent_alias": "case-39",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 3,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 88,
+          "gen_ai.usage.output_tokens": 14,
+          "gen_ai.usage.total_tokens": 102
+        }
+      }
+    ]
+  },
+  {
+    "case": "known_zero",
+    "policy": "naive",
+    "synthetic_span_alias": "case-40",
+    "operation": "gen_ai.invoke_agent",
+    "seconds": 143.202169,
+    "attrs": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.agent.name": "Second Counter naive",
+      "stockroom.outcome": "known",
+      "stockroom.answer_cache_hit": false,
+      "stockroom.available_to_promise": 0,
+      "stockroom.requested": 1,
+      "stockroom.can_ship": false
+    },
+    "children": [
+      {
+        "synthetic_span_alias": "case-40-1",
+        "parent_alias": "case-40",
+        "operation": "gen_ai.chat",
+        "attrs": {
+          "gen_ai.operation.name": "chat",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.request.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.provider.name": "llama.cpp",
+          "stockroom.attempt": 1,
+          "gen_ai.response.model": "Qwen2.5-0.5B-Instruct-Q4_K_M",
+          "gen_ai.usage.input_tokens": 73,
+          "gen_ai.usage.output_tokens": 5,
+          "gen_ai.usage.total_tokens": 78
+        }
+      },
+      {
+        "synthetic_span_alias": "case-40-2",
+        "parent_alias": "case-40",
+        "operation": "gen_ai.execute_tool",
+        "attrs": {
+          "gen_ai.operation.name": "execute_tool",
+          "gen_ai.agent.name": "Second Counter naive",
+          "gen_ai.tool.name": "stock_available",
+          "stockroom.attempt": 1,
+          "stockroom.revision": 2,
+          "stockroom.on_hand": 6,
+          "stockroom.reserved": 5,
+          "stockroom.inspection_held": 1,
+          "stockroom.available_to_promise": 0
+        }
+      }
+    ]
+  }
+]

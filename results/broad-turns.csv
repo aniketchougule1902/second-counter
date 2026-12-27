@@ -1,0 +1,41 @@
+ordinal,round,mode,case,models,tools,errors,tokens_in,tokens_out,cache,seconds,actual_answer,correct
+1,1,naive,clean,1,1,0,73,5,False,15.42643,,
+2,1,naive,repeat,1,1,0,73,5,False,36.279567,,
+3,1,naive,case_alias,3,2,2,240,14,False,126.08247,,
+4,1,naive,separated_alias,3,3,3,249,19,False,117.48834,,
+5,1,naive,missing,3,3,3,249,19,False,76.336241,,
+6,1,naive,after_reservation,1,1,0,73,5,False,25.167895,,
+7,1,naive,repeat_new_snapshot,1,1,0,73,5,False,37.378301,,
+8,1,naive,unseen_phrasing,1,1,0,76,4,False,43.2716,,
+9,1,naive,ambiguous,3,0,0,252,42,False,161.167995,,
+10,1,naive,known_zero,1,1,0,73,5,False,29.117457,,
+11,1,guarded,clean,1,1,0,73,5,False,67.929996,,
+12,1,guarded,repeat,0,0,0,0,0,True,0.000342,,
+13,1,guarded,case_alias,2,1,0,152,10,False,104.674932,,
+14,1,guarded,separated_alias,1,1,0,71,9,False,18.964882,,
+15,1,guarded,missing,1,1,1,71,9,False,56.287883,,
+16,1,guarded,after_reservation,1,1,0,73,5,False,71.60755,,
+17,1,guarded,repeat_new_snapshot,0,0,0,0,0,True,0.000226,,
+18,1,guarded,unseen_phrasing,0,0,0,0,0,True,0.000723,,
+19,1,guarded,ambiguous,0,0,0,0,0,False,0.00012,,
+20,1,guarded,known_zero,1,1,0,73,5,False,42.431628,,
+21,2,guarded,clean,1,1,0,73,5,False,67.887765,,
+22,2,guarded,repeat,0,0,0,0,0,True,0.001367,,
+23,2,guarded,case_alias,2,1,0,152,10,False,174.765355,,
+24,2,guarded,separated_alias,1,1,0,71,9,False,73.374799,4 available to promise.,True
+25,2,guarded,missing,1,1,1,71,9,False,27.867947,No matching stock record; quantity unknown.,True
+26,2,guarded,after_reservation,1,1,0,73,5,False,11.387458,No: 3 available to promise; requested 5.,True
+27,2,guarded,repeat_new_snapshot,0,0,0,0,0,True,0.000274,No: 3 available to promise; requested 5.,True
+28,2,guarded,unseen_phrasing,0,0,0,0,0,True,0.00023,16 available to promise.,True
+29,2,guarded,ambiguous,0,0,0,0,0,False,0.000188,Could not verify a single requested SKU; no promise made.,True
+30,2,guarded,known_zero,1,1,0,73,5,False,69.582906,No: 0 available to promise; requested 1.,True
+31,2,naive,clean,1,1,0,73,5,False,54.477999,Yes: 7 available to promise; requested 5.,True
+32,2,naive,repeat,1,1,0,73,5,False,58.687097,Yes: 7 available to promise; requested 5.,True
+33,2,naive,case_alias,3,2,2,240,14,False,173.97757,No matching stock record; quantity unknown.,False
+34,2,naive,separated_alias,3,3,3,249,19,False,174.788458,No matching stock record; quantity unknown.,False
+35,2,naive,missing,3,3,3,249,19,False,96.870152,No matching stock record; quantity unknown.,True
+36,2,naive,after_reservation,1,1,0,73,5,False,47.28324,No: 3 available to promise; requested 5.,True
+37,2,naive,repeat_new_snapshot,1,1,0,73,5,False,65.991847,No: 3 available to promise; requested 5.,True
+38,2,naive,unseen_phrasing,1,1,0,76,4,False,57.513507,16 available to promise.,True
+39,2,naive,ambiguous,3,0,0,252,42,False,430.121403,Could not verify a single requested SKU; no promise made.,True
+40,2,naive,known_zero,1,1,0,73,5,False,143.202169,No: 0 available to promise; requested 1.,True

@@ -1,0 +1,2 @@
+llama-cpp-python==0.3.38
+sentry-sdk==2.44.0

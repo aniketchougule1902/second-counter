@@ -1,0 +1,77 @@
+{
+  "totals": {
+    "naive": {
+      "models": 36,
+      "tools": 28,
+      "errors": 16,
+      "tokens_in": 2862,
+      "tokens_out": 246,
+      "cache": 0,
+      "turns": 20,
+      "summed_root_seconds": 1970.629738,
+      "total_tokens": 3108
+    },
+    "guarded": {
+      "models": 14,
+      "tools": 12,
+      "errors": 2,
+      "tokens_in": 1026,
+      "tokens_out": 86,
+      "cache": 6,
+      "turns": 20,
+      "summed_root_seconds": 786.766571,
+      "total_tokens": 1112
+    }
+  },
+  "rounds": {
+    "1": {
+      "naive": {
+        "models": 18,
+        "tools": 14,
+        "errors": 8,
+        "tokens_in": 1431,
+        "tokens_out": 123,
+        "cache": 0,
+        "turns": 10,
+        "summed_root_seconds": 667.716296,
+        "total_tokens": 1554
+      },
+      "guarded": {
+        "models": 7,
+        "tools": 6,
+        "errors": 1,
+        "tokens_in": 513,
+        "tokens_out": 43,
+        "cache": 3,
+        "turns": 10,
+        "summed_root_seconds": 361.898282,
+        "total_tokens": 556
+      }
+    },
+    "2": {
+      "naive": {
+        "models": 18,
+        "tools": 14,
+        "errors": 8,
+        "tokens_in": 1431,
+        "tokens_out": 123,
+        "cache": 0,
+        "turns": 10,
+        "summed_root_seconds": 1302.913442,
+        "total_tokens": 1554
+      },
+      "guarded": {
+        "models": 7,
+        "tools": 6,
+        "errors": 1,
+        "tokens_in": 513,
+        "tokens_out": 43,
+        "cache": 3,
+        "turns": 10,
+        "summed_root_seconds": 424.868289,
+        "total_tokens": 556
+      }
+    }
+  },
+  "coverage": "40 real SDK turns, 2 rounds x 10 cases x 2 policies. Original process interrupted after 23: original raw SDK envelopes retained, full historical answer text not retained; no pooled answer-accuracy claim. Resume covered only final 17 missing turns and restored deterministic synthetic state; original cold/warm process differences limit timing extrapolation. API bill zero, hardware unpriced. Local SDK transport, not the separate verified live Sentry showcase."
+}

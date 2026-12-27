@@ -1,0 +1,8 @@
+// Component smoke test, not a browser screenshot. Run: node test-replay.cjs <html-file>
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const raw=fs.readFileSync(process.argv[2],'utf8');const parts=[...raw.matchAll(/<script(?:[^>]*)>([\s\S]*?)<\/script>/g)].map(m=>m[1]);assert.equal(parts.length,2);
+class Element{constructor(){this.children=[];this.textContent='';this.attributes={};this.className=''}append(...v){this.children.push(...v)}replaceChildren(...v){this.children=v}setAttribute(k,v){this.attributes[k]=v}}
+const ids=Object.fromEntries(['data','nav','title','bins','legend','answer','sub','cards'].map(k=>[k,new Element()]));ids.data.textContent=parts[0];
+vm.runInNewContext(parts[1],{document:{getElementById:n=>ids[n],querySelector:q=>ids[q.slice(1)],createElement:n=>new Element()}});
+const inspect=(idx,units,word,hit)=>{ids.nav.children[idx].onclick();assert.equal(ids.nav.children.length,4);assert.match(ids.answer.textContent,new RegExp('^'+word+': '+units+' available'));assert.equal(ids.bins.children.filter(x=>x.className==='bin available').length,units);assert.equal(ids.bins.children.length,12);assert.equal(ids.sub.textContent.includes('reused stock quantity'),hit);assert.equal(ids.cards.children.length,2);assert.equal(ids.nav.children.filter(x=>x.attributes['aria-pressed']==='true').length,1)};
+inspect(0,7,'Yes',false);inspect(1,7,'Yes',true);inspect(2,3,'No',false);inspect(3,3,'No',true);console.log('PASS: actual replay script and embedded records, all four turn buttons, 12 bins and 7→3 availability, yes→no, per-turn cache state, both policies. DOM component test only; cloud Chromium executable unavailable.');
